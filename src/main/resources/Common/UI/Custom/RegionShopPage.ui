@@ -1,0 +1,124 @@
+$C = "Common.ui";
+
+Group #RegionShopPage {
+  LayoutMode: Center;
+
+  Group #MainContainer {
+    Anchor: (Width: 560, Height: 310);
+    Background: #333333;
+
+    Group #Header {
+      Anchor: (Top: 0, Left: 0, Right: 0, Height: 52);
+      Background: #2a2a2a;
+
+      Label #ShopTitle {
+        Anchor: (Height: 35);
+        Text: "Region Shop";
+        Style: (FontSize: 18, TextColor: #F2F6FF, RenderBold: true, Alignment: Center);
+      }
+
+    }
+
+    Group #SubHeaderBar {
+      Anchor: (Top: 52, Left: 0, Right: 0, Height: 40);
+      Background: #2f2f2f;
+      Padding: 25;
+
+      Label #ShopCoins {
+        Anchor: (Left: 0, Width: 120, Height: 18);
+        Text: "Coins: 0";
+        Style: (FontSize: 12, TextColor: #E4C27A, RenderBold: true, Alignment: Start, VerticalAlignment: Center);
+      }
+
+      Label #ShopRegion {
+        Anchor: (Left: 120, Right: 180, Height: 18);
+        Text: "Region: -";
+        Style: (FontSize: 11, TextColor: #BFD3FF, Alignment: Center, VerticalAlignment: Center);
+      }
+
+      Label #ShopLevel {
+        Anchor: (Right: 0, Width: 180, Height: 18);
+        Text: "Discovery Pack Level: 1/15";
+        Style: (FontSize: 11, TextColor: #9FB3D8, Alignment: End, VerticalAlignment: Center);
+      }
+    }
+
+    Group #ContentArea {
+      Anchor: (Top: 80, Left: 0, Right: 0, Bottom: 48);
+      LayoutMode: Top;
+      Padding: 20;
+
+      Label #PackTitle {
+        Anchor: (Height: 22, Bottom: 6);
+        Text: "Discovery Pack";
+        Style: (FontSize: 15, TextColor: #F2F6FF, RenderBold: true, Alignment: Start, VerticalAlignment: Center);
+      }
+
+      Label #ShopPackDesc {
+        Anchor: (Height: 18, Bottom: 4);
+        Text: "Discovery packs are loot packages with random items or tools.";
+        Style: (FontSize: 12, TextColor: #B6C2D8, Alignment: Start, VerticalAlignment: Center);
+      }
+
+      Label #ShopPackDesc2 {
+        Anchor: (Height: 18, Bottom: 10);
+        Text: "Upgrade your packs to receive better stuff.";
+        Style: (FontSize: 12, TextColor: #B6C2D8, Alignment: Start, VerticalAlignment: Center);
+      }
+
+      Group #BuyPackRow {
+        Anchor: (Height: 30, Bottom: 6);
+
+      Label #ShopPackCost {
+        Anchor: (Left: 0, Top: 0, Bottom: 0);
+        Text: "Open pack: 1 coin";
+        Style: (FontSize: 11, TextColor: #E9D39B, RenderBold: true, Alignment: Start, VerticalAlignment: Center);
+      }
+
+        Button #BuyPackButton {
+          Anchor: (Width: 110, Height: 30, Right: 0);
+          Background: #2a2a2a;
+          Label #BuyPackLabel {
+            Anchor: (Left: 0, Top: 0, Right: 0, Bottom: 0);
+            Text: "Open Pack";
+            Style: (FontSize: 12, TextColor: #F6FAFF, RenderBold: true, Alignment: Center, VerticalAlignment: Center);
+          }
+        }
+      }
+
+      Group #UpgradePackRow {
+        Anchor: (Height: 30, Bottom: 10);
+
+      Label #ShopPackUpgradeCost {
+        Anchor: (Left: 0, Top: 0, Bottom: 0);
+        Text: "Upgrade: 3 coins";
+        Style: (FontSize: 11, TextColor: #E9D39B, RenderBold: true, Alignment: Start, VerticalAlignment: Center);
+      }
+
+        Button #UpgradePackButton {
+          Anchor: (Width: 110, Height: 30, Right: 0);
+          Background: #2a2a2a;
+          Label #UpgradePackLabel {
+            Anchor: (Left: 0, Top: 0, Right: 0, Bottom: 0);
+            Text: "Upgrade";
+            Style: (FontSize: 12, TextColor: #F6FAFF, RenderBold: true, Alignment: Center, VerticalAlignment: Center);
+          }
+        }
+      }
+    }
+
+    // Footer
+    Group #Footer {
+      Anchor: (Bottom: 0, Left: 0, Right: 0, Height: 50, Width: 500);
+      Background: #2a2a2a;
+      Padding: 12;
+
+      Label {
+        Anchor: (Left: 0, Height: 50);
+        Text: "© Landscaper";
+        Style: (FontSize: 14, RenderBold: true, TextColor: #C9B17A, VerticalAlignment: Center);
+        Padding: 8;
+      }
+    }
+  }
+}
